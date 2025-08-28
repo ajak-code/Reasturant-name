@@ -1,0 +1,107 @@
+/* Universal selector */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* General body styling */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #0f8f2b;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Hero section */
+#hero {
+  background: url("https://images.unsplash.com/photo-1504674900247-0877df9cc836") no-repeat center/cover;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+  box-shadow: inset 0 0 0 2000px rgba(0,0,0,0.4);
+}
+# La Bella Cuisine h1 {
+  font-size: 3rem;
+  font-family: "Georgia", serif;
+  margin-bottom: 10px;
+}
+#hero p {
+  font-size: 1.2rem;
+  font-style: italic;
+}
+
+/* Menu layout */
+#menu {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Category titles */
+h2 {
+  font-size: 2rem;
+  margin: 30px 0 15px;
+  border-bottom: 3px solid #e6e6e6;
+  padding-bottom: 8px;
+  font-family: "Trebuchet MS", sans-serif;
+  color: #444;
+}
+
+/* Menu items */
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 14px 18px;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+.item:hover {
+  background: #faf0e6;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Descendant selectors */
+.category .item-name {
+  font-weight: 600;
+  font-size: 1rem;
+}
+.category .price {
+  font-weight: bold;
+  font-size: 1rem;
+  color: #006400;
+  min-width: 70px;
+  text-align: right;
+}
+
+/* Special dish */
+.special {
+  border: 2px solid #ffd700;
+  background: #fffbe6;
+}
+.special .item-name::before {
+  content: "⭐ ";
+  color: #ff9900;
+}
+
+/* Attribute selector for spicy dishes */
+.item[data-spicy="true"] .item-name::after {
+  content: " 🌶️";
+  color: red;
+  font-weight: bold;
+}
+
+/* Footer */
+#footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: #ddd;
+  margin-top: 40px;
+}
